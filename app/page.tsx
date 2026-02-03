@@ -1,6 +1,5 @@
 import Hero from '../components/Hero'
 import FeatureSection from '../components/FeatureSection'
-import Link from 'next/link'
 
 export default function Home() {
     return (

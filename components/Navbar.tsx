@@ -32,7 +32,7 @@ export default function Navbar() {
                             <Link href="/temple" className="font-sans text-sm font-bold text-white hover:text-temple-gold transition-colors tracking-widest uppercase">Temple</Link>
                             <Link href="/visit" className="font-sans text-sm font-bold text-white hover:text-temple-gold transition-colors tracking-widest uppercase">Visit</Link>
                             <Link href="/events" className="font-sans text-sm font-bold text-white hover:text-temple-gold transition-colors tracking-widest uppercase">Events</Link>
-                            <Link href="/contact" className="font-sans text-sm font-bold text-white hover:text-temple-gold transition-colors tracking-widest uppercase">Contact</Link>
+        
                         </div>
 
                         <div className="md:hidden">

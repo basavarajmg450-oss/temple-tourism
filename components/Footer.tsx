@@ -15,7 +15,7 @@ export default function Footer() {
                             <li><Link href="/temple" className="hover:text-temple-gold transition-colors border-b border-transparent hover:border-temple-gold inline-block pb-1">Temple Details</Link></li>
                             <li><Link href="/visit" className="hover:text-temple-gold transition-colors border-b border-transparent hover:border-temple-gold inline-block pb-1">Visitor Information</Link></li>
                             <li><Link href="/events" className="hover:text-temple-gold transition-colors border-b border-transparent hover:border-temple-gold inline-block pb-1">Festivals</Link></li>
-                            <li><Link href="/contact" className="hover:text-temple-gold transition-colors border-b border-transparent hover:border-temple-gold inline-block pb-1">Contact Us</Link></li>
+                            
                         </ul>
                     </div>
                     <div>
@@ -23,10 +23,7 @@ export default function Footer() {
                         <p className="text-sm opacity-80 mb-2">Morning: <span className="text-white font-semibold">6:00 AM - 12:00 PM</span></p>
                         <p className="text-sm opacity-80">Evening: <span className="text-white font-semibold">4:00 PM - 8:00 PM</span></p>
                     </div>
-                    <div>
-                        <h4 className="font-serif text-lg font-bold mb-6 text-temple-gold tracking-wide">Emergency Contacts</h4>
-                        <p className="text-sm opacity-80 leading-relaxed">Temple Office: +91-XXXX-XXXXXX<br />Police: 100<br />Medical: 108</p>
-                    </div>
+                    
                 </div>
 
                 {/* Decorative Separator */}
