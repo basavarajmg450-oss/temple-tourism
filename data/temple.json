@@ -1,0 +1,127 @@
+{
+    "name": "Sri Mallikarjuna Swamy Temple",
+    "location": "Mrugavadhe Village, Shivamogga Taluk, Shivamogga District, Karnataka - 577227, India",
+    "description": "Sri Mallikarjuna Swamy Temple is a sacred Hindu temple dedicated to Lord Shiva, located in the serene village of Mrugavadhe in Shivamogga district, Karnataka. This ancient temple is one of the significant Shaivite pilgrimage centers in the Malnad region, attracting devotees from across Karnataka and neighboring states.",
+    "history": "The temple dates back to the 9th-10th century CE, constructed during the reign of the Western Chalukya dynasty. The temple has been a center of spiritual activity for over a thousand years, with several renovations and additions made by various dynasties including the Hoysalas and Vijayanagaras. The temple's architecture reflects the Dravidian style with intricate carvings and sculptures that depict various episodes from Hindu mythology.",
+    "significance": "Mallikarjuna Swamy is considered one of the twelve Jyotirlingas mentioned in the Shiva Purana. The temple is particularly famous for its annual festivals and the spiritual atmosphere that prevails throughout the year. Devotees believe that worshiping here brings peace, prosperity, and liberation from the cycle of birth and death.",
+    "deity": {
+        "main": "Lord Shiva (Mallikarjuna Swamy) - The presiding deity in the form of a sacred lingam",
+        "consort": "Goddess Parvati (Brahmaramba) - The divine consort of Lord Shiva",
+        "other": [
+            "Lord Ganesha - The remover of obstacles",
+            "Lord Subramanya - The god of war and wisdom",
+            "Lord Hanuman - The devotee of Lord Rama",
+            "Nandi - The divine bull and vehicle of Lord Shiva"
+        ]
+    },
+    "architecture": "The temple complex features magnificent Dravidian architecture with a towering gopuram (gateway tower) adorned with intricate carvings. The sanctum sanctorum houses the sacred lingam, and the temple includes multiple shrines, pillared halls (mantapas), and a sacred temple tank. The architecture showcases the evolution of temple building traditions from the Chalukya period, with later additions reflecting Hoysala and Vijayanagara styles.",
+    "darshanTimings": {
+        "morning": "6:00 AM - 12:00 PM",
+        "evening": "4:00 PM - 8:00 PM",
+        "special": "Extended hours during festivals"
+    },
+    "poojaSeva": [
+        {
+            "name": "Abhishekam",
+            "time": "Morning 7:00 AM",
+            "description": "Sacred bathing ceremony for the deity with milk, honey, and other auspicious substances",
+            "significance": "Believed to cleanse sins and bring prosperity"
+        },
+        {
+            "name": "Rudrabhishekam",
+            "time": "Monday mornings",
+            "description": "Special pooja dedicated to Lord Shiva with chanting of Rudram",
+            "significance": "Particularly auspicious on Mondays"
+        },
+        {
+            "name": "Lingaarchana",
+            "time": "Daily morning and evening",
+            "description": "Worship of the sacred lingam with flowers and offerings",
+            "significance": "Core ritual of Shiva worship"
+        },
+        {
+            "name": "Annadanam",
+            "time": "Daily",
+            "description": "Free meal service for devotees and pilgrims",
+            "significance": "Spiritual practice of feeding the hungry"
+        },
+        {
+            "name": "Special Poojas",
+            "time": "As requested",
+            "description": "Custom poojas for specific occasions and ceremonies",
+            "significance": "Personalized spiritual services"
+        }
+    ],
+    "festivals": [
+        {
+            "name": "Maha Shivaratri",
+            "date": "February/March (Phalguna month)",
+            "description": "Grand celebration with night-long prayers, fasting, and special rituals",
+            "highlights": [
+                "All-night vigil",
+                "Rudrabhishekam",
+                "Cultural programs",
+                "Mass feeding"
+            ]
+        },
+        {
+            "name": "Kartika Masa",
+            "date": "November/December",
+            "description": "Holy month dedicated to Lord Shiva with daily special poojas",
+            "highlights": [
+                "Daily abhishekams",
+                "Lamp lighting ceremonies",
+                "Devotional music"
+            ]
+        },
+        {
+            "name": "Temple Anniversary",
+            "date": "Annual celebration",
+            "description": "Celebration of the temple's founding with special events",
+            "highlights": [
+                "Religious discourses",
+                "Free meals",
+                "Community service"
+            ]
+        }
+    ],
+    "entryRules": {
+        "dressCode": "Traditional attire preferred; modest clothing required. Men: dhoti/veshti, Women: saree/chudidar",
+        "prohibitions": "No photography in sanctum, no leather items (belts, bags), no smoking/alcohol, maintain silence",
+        "specialNotes": "Remove footwear before entering temple premises. Women during menstruation period may visit but not enter sanctum",
+        "facilities": "Drinking water, restroom facilities, free parking, shoe storage"
+    },
+    "contact": {
+        "office": "+91-XXXX-XXXXXX",
+        "priest": "+91-XXXX-XXXXXX",
+        "trust": "Sri Mallikarjuna Temple Trust",
+        "email": "info@mallikarjunatemple.org"
+    },
+    "gallery": [
+        "/images/temple-main.jpg",
+        "/images/sanctum.jpg",
+        "/images/gopuram.jpg",
+        "/images/festival.jpg",
+        "/images/interior.jpg",
+        "/images/deities.jpg",
+        "/images/architecture.jpg",
+        "/images/temple-pond.jpg"
+    ],
+    "nearbyAttractions": [
+        {
+            "name": "Jog Falls",
+            "distance": "45 km",
+            "description": "Second highest waterfall in India"
+        },
+        {
+            "name": "Shivamogga Town",
+            "distance": "15 km",
+            "description": "District headquarters with markets and facilities"
+        },
+        {
+            "name": "Bhadravati",
+            "distance": "25 km",
+            "description": "Industrial town with historical temples"
+        }
+    ]
+}

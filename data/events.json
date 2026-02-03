@@ -1,0 +1,65 @@
+[
+    {
+        "name": "Maha Shivaratri",
+        "date": "February/March (Phalguna month)",
+        "description": "Grand celebration with night-long prayers, fasting, and special rituals. Thousands of devotees participate in this auspicious night dedicated to Lord Shiva.",
+        "highlights": [
+            "All-night vigil with continuous chanting",
+            "Rudrabhishekam ceremony",
+            "Cultural programs and devotional music",
+            "Mass feeding (Annadanam) for devotees",
+            "Special decorations and lighting"
+        ],
+        "significance": "Most important festival celebrating Lord Shiva's divine marriage with Goddess Parvati"
+    },
+    {
+        "name": "Kartika Masa",
+        "date": "November/December (Kartika month)",
+        "description": "Holy month dedicated to Lord Shiva with daily special poojas and celebrations. The entire month is considered highly auspicious for Shiva worship.",
+        "highlights": [
+            "Daily abhishekams with special rituals",
+            "Deepam (lamp) lighting ceremonies",
+            "Devotional music and bhajans",
+            "Special prasad distribution",
+            "Community gatherings and discourses"
+        ],
+        "significance": "Sacred month for intensified spiritual practices and Lord Shiva worship"
+    },
+    {
+        "name": "Pradosham",
+        "date": "Every 13th day of lunar cycle (Pradosham)",
+        "description": "Special evening pooja performed during the auspicious Pradosham time, considered highly beneficial for spiritual progress.",
+        "highlights": [
+            "Evening abhishekam ceremony",
+            "Devotional singing and chanting",
+            "Prasad distribution to devotees",
+            "Special prayers for well-being"
+        ],
+        "significance": "Auspicious time for Lord Shiva worship and spiritual cleansing"
+    },
+    {
+        "name": "Temple Anniversary",
+        "date": "Annual celebration (varies by temple calendar)",
+        "description": "Celebration of the temple's founding anniversary with special events, cultural programs, and community participation.",
+        "highlights": [
+            "Religious discourses by scholars",
+            "Free meals for all visitors",
+            "Community service activities",
+            "Cultural performances",
+            "Special poojas and ceremonies"
+        ],
+        "significance": "Commemorates the temple's establishment and ongoing spiritual legacy"
+    },
+    {
+        "name": "Guru Purnima",
+        "date": "July (Ashada Purnima)",
+        "description": "Celebration honoring spiritual teachers and gurus, with special prayers and offerings.",
+        "highlights": [
+            "Special poojas for spiritual masters",
+            "Devotional programs",
+            "Community gatherings",
+            "Blessings for students and seekers"
+        ],
+        "significance": "Day to honor the guru-disciple tradition and seek spiritual guidance"
+    }
+]

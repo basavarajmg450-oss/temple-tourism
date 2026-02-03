@@ -1,0 +1,110 @@
+[
+    {
+        "name": "Sri Mallikarjuna Temple Dharmashala",
+        "type": "Temple Dharmashala",
+        "location": "Adjacent to temple premises, Srimangala",
+        "contact": "+91-8182-236001",
+        "facilities": [
+            "Free accommodation for devotees",
+            "Separate sections for men and women",
+            "Basic bedding and toilet facilities",
+            "Temple dining hall access",
+            "24/7 security",
+            "Hot water during winter months"
+        ],
+        "price": "Free (voluntary donation appreciated)",
+        "distance": "On temple premises",
+        "rating": 4.2,
+        "amenities": ["Free WiFi", "Temple view", "Vegetarian meals", "Prayer hall access"]
+    },
+    {
+        "name": "Hotel Mallikarjuna International",
+        "type": "3-Star Hotel",
+        "location": "Near Mrugavadhe bus stand, Shivamogga",
+        "contact": "+91-8182-236500",
+        "facilities": [
+            "AC and non-AC rooms",
+            "Pure vegetarian restaurant",
+            "Room service",
+            "Laundry service",
+            "Doctor on call",
+            "Car rental service"
+        ],
+        "price": "₹1,200-2,500/night",
+        "distance": "2 km from temple",
+        "rating": 4.0,
+        "amenities": ["Free parking", "24/7 reception", "Travel desk", "Temple shuttle"]
+    },
+    {
+        "name": "KSTDC Mayura Shivamogga",
+        "type": "Government Tourist Lodge",
+        "location": "Gandhi Nagar, Shivamogga",
+        "contact": "+91-8182-258401",
+        "facilities": [
+            "Clean and hygienic rooms",
+            "Multi-cuisine restaurant",
+            "Conference facilities",
+            "Beautiful garden",
+            "Parking space",
+            "Travel assistance"
+        ],
+        "price": "₹800-1,800/night",
+        "distance": "15 km from temple",
+        "rating": 3.8,
+        "amenities": ["Government rates", "Central location", "Family rooms", "Local tours"]
+    },
+    {
+        "name": "Hotel Crystal Inn",
+        "type": "Budget Hotel",
+        "location": "Near Shivamogga bus stand",
+        "contact": "+91-8182-236789",
+        "facilities": [
+            "Budget-friendly rooms",
+            "Attached bathrooms",
+            "24-hour hot water",
+            "Common TV room",
+            "Security lockers",
+            "Wake-up calls"
+        ],
+        "price": "₹600-1,200/night",
+        "distance": "12 km from temple",
+        "rating": 3.6,
+        "amenities": ["Free breakfast", "Local transport", "Temple information", "Clean rooms"]
+    },
+    {
+        "name": "Anjanadri Hill Resort",
+        "type": "Resort",
+        "location": "Anjanadri Hills, near Shivamogga",
+        "contact": "+91-8182-245678",
+        "facilities": [
+            "Hill-view cottages",
+            "Swimming pool",
+            "Multi-cuisine restaurant",
+            "Adventure activities",
+            "Spa services",
+            "Conference hall"
+        ],
+        "price": "₹2,500-5,000/night",
+        "distance": "20 km from temple",
+        "rating": 4.4,
+        "amenities": ["Nature views", "Adventure sports", "Fine dining", "Luxury stay"]
+    },
+    {
+        "name": "Shivamogga Youth Hostel",
+        "type": "Youth Hostel",
+        "location": "Near Shivamogga railway station",
+        "contact": "+91-8182-236234",
+        "facilities": [
+            "Dormitory and private rooms",
+            "Shared kitchen facilities",
+            "Common areas",
+            "Luggage storage",
+            "Travel information",
+            "Laundry facilities"
+        ],
+        "price": "₹300-800/night",
+        "distance": "14 km from temple",
+        "rating": 3.9,
+        "amenities": ["Budget travel", "Social atmosphere", "Local guides", "Temple tours"]
+    }
+]
